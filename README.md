@@ -1,0 +1,1 @@
+# FigmaMCP-Schema
